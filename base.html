@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+<center>
+    <div id="main">
+        <div class="blank">Simple Calculator</div>
+        <div id="screen"><p class="input" id="input"></p>
+        <h1 id="result" ></h1>
+        </div>
+
+        <div class="blank"></div>
+        <div> 
+            <button id="val" value="9" onclick="res+=9;document.getElementById('input').innerText=res;">9</button>
+            <button id="val" value="8" onclick="res+=8;document.getElementById('input').innerText=res;">8</button>
+            <button id="val" value="7" onclick="res+=7;document.getElementById('input').innerText=res;">7</button>
+            <button id="val" value="=" onclick="document.getElementById('result').innerText=res=eval(res)">=</button>
+        </div>
+        <div id="small_space"></div>
+        <div> 
+            <button id="val" value="6" onclick="res+=6;document.getElementById('input').innerText=res;">6</button>
+            <button id="val" value="5" onclick="res+=5;document.getElementById('input').innerText=res;">5</button>
+            <button id="val" value="4" onclick="res+=4;document.getElementById('input').innerText=res;">4</button>
+            <button id="val" value="+" onclick="res+='+';document.getElementById('input').innerText=res;">+</button>
+        </div>
+        <div id="small_space"></div>
+        <div> 
+            <button id="val" value="3" onclick="res+=3;document.getElementById('input').innerText=res;">3</button>
+            <button id="val" value="2" onclick="res+=2;document.getElementById('input').innerText=res;">2</button>
+            <button id="val" value="1" onclick="res+=1;document.getElementById('input').innerText=res;">1</button>
+            <button id="val" value="-" onclick="res+='-';document.getElementById('input').innerText=res;">-</button>
+        </div>
+        <div id="small_space"></div>
+        <div> 
+            <button id="val" value="0"  onclick="res+='0';document.getElementById('input').innerText=res;">0</button>
+            <button id="val" value="."  onclick="res+='.';document.getElementById('input').innerText=res;">.</button>
+            <button id="val" value="*"  onclick="res+='*';document.getElementById('input').innerText=res;">*</button>
+            <button id="val" value="/"  onclick="res+='/';document.getElementById('input').innerText=res;">/</button>
+        </div>
+        <div id="small_space"></div>
+    </div>
+</center>
+</body>
+</html>
+ 
